@@ -1,0 +1,17 @@
+{
+  "name": "cardgamejs",
+  "version": "1.0.0",
+  "description": "A Discord Bot for a Card Game",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Jannick Medda",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^17.2.1",
+    "mysql": "^2.18.1",
+    "sqlite3": "^5.1.7"
+  }
+}
